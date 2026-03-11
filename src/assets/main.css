@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-primary: rgb(var(--color-primary));
+  --color-secondary: rgb(var(--color-secondary));
+  --color-surface: rgb(var(--color-surface));
+  --color-text: rgb(var(--color-text));
+}
+
+/* ── 藍色主題 ── */
+[data-theme='blue-theme'] {
+  --color-primary: 99, 132, 255;
+  --color-secondary: 10, 25, 74;
+  --color-surface: 230, 235, 255;
+  --color-text: 10, 15, 50;
+}
+[data-theme='blue-theme'][data-mode='dark'] {
+  --color-primary: 17, 42, 117;
+  --color-secondary: 60, 90, 200;
+  --color-surface: 26, 26, 26;
+  --color-text: 255, 255, 255;
+}
+
+/* ── 紅色主題 ── */
+[data-theme='red-theme'] {
+  --color-primary: 239, 68, 68;
+  --color-secondary: 127, 29, 29;
+  --color-surface: 255, 235, 235;
+  --color-text: 50, 10, 10;
+}
+[data-theme='red-theme'][data-mode='dark'] {
+  --color-primary: 185, 28, 28;
+  --color-secondary: 185, 28, 28;
+  --color-surface: 40, 20, 20;
+  --color-text: 255, 200, 200;
+}
+
+/* ── 綠色主題 ── */
+[data-theme='green-theme'] {
+  --color-primary: 74, 222, 128;
+  --color-secondary: 22, 101, 52;
+  --color-surface: 235, 255, 240;
+  --color-text: 10, 40, 20;
+}
+[data-theme='green-theme'][data-mode='dark'] {
+  --color-primary: 21, 128, 61;
+  --color-secondary: 34, 197, 94;
+  --color-surface: 20, 40, 25;
+  --color-text: 200, 255, 210;
+}
